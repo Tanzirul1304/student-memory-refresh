@@ -10,9 +10,15 @@ public class Ferrari {
         System.out.println("EHEHEHEHEHEHE");
     }
 
-    public void drift(){
-        //todo add method body
+    public void drift() {
+        System.out.println("DRIFTINGGGG");
     }
 
-    //todo create more methods
+    public void accelerate() {
+        System.out.println("FASTER FASTER!");
+    }
+    @Override
+    public String toString() {
+        return "Ferrari";
+    }
 }
